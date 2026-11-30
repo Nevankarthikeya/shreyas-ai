@@ -1,0 +1,8 @@
+symbol,date,close,RSI14,SMA50,SMA200,Return20D_pct,score,decision,reasons,risks
+21STCENMGM,2026-11-05,57.54,66.44,43.42,37.51,50.0,3,BUY WATCH,price > SMA50 > SMA200; positive 20-session return,
+360ONE,2026-11-05,1139.2,64.65,1074.51,1083.88,7.29,1,HOLD / WAIT,moderate RSI; positive 20-session return,SMA50 < SMA200
+20MICRONS,2026-11-05,182.71,47.75,201.17,185.82,-10.68,1,HOLD / WAIT,SMA50 > SMA200; moderate RSI,negative 20-session return
+BPCL,2026-11-05,317.6,65.56,302.23,315.44,7.17,0,HOLD / WAIT,positive 20-session return,SMA50 < SMA200
+3IINFOLTD,2026-11-05,19.43,29.79,22.67,18.66,-14.82,0,HOLD / WAIT,SMA50 > SMA200,RSI below 30; negative 20-session return
+3BBLACKBIO,2026-11-05,1322.8,41.62,1433.04,,-16.02,0,HOLD / WAIT,moderate RSI,insufficient 200-day history; negative 20-session return
+ASHOKLEY,2026-11-05,168.34,72.79,157.05,166.82,12.83,-1,HOLD / WAIT,positive 20-session return,SMA50 < SMA200; RSI above 70
