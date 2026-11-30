@@ -351,7 +351,7 @@ def test_api_credentials(f_key: str, t_key: str, tav_key: str, g_key: str):
 
 def create_app():
     # Build Gradio UI
-    with gr.Blocks(title="Antigravity Indian Stock Advisor", analytics_enabled=False, css=custom_css) as demo:
+    with gr.Blocks(title="Antigravity Indian Stock Advisor", analytics_enabled=False) as demo:
 
         # Header Banne
         gr.HTML(
@@ -756,12 +756,14 @@ if __name__ == "__main__":
             server_name=server_name,
             server_port=port,
             css=custom_css,
-            show_error=True
+            show_error=True,
+            share=False
         )
     except OSError:
         # Graceful fallback if specified local port is temporarily in TIME_WAIT
         demo.launch(
             server_name=server_name,
             css=custom_css,
-            show_error=True
+            show_error=True,
+            share=False
         )
